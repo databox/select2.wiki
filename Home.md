@@ -1,1 +1,1 @@
-Welcome to the select2 wiki!
+* [Making Release](https://github.com/databox/select2/wiki/Making-release)
